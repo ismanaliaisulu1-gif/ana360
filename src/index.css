@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+:root {
+  --color-pink-bg: #FFF5F8;
+  --color-pink-card: #FFFFFF;
+  --color-pink-btn: #AC456B;
+  --color-pink-btn-hover: #963659;
+  --color-pink-decor: #FAD5E3;
+  --color-pink-text: #403440;
+  --color-pink-muted: #735E73;
+
+  --color-blue-bg: #F2F8FF;
+  --color-blue-card: #FFFFFF;
+  --color-blue-primary: #386BA6;
+  --color-blue-primary-hover: #2B5586;
+  --color-blue-decor: #D5E8FA;
+  --color-blue-text: #303E50;
+  --color-blue-muted: #5B6E85;
+}
+
+@layer utilities {
+  /* Butterfly Floating Keyframes */
+  @keyframes butterflyFloat1 {
+    0%, 100% {
+      transform: translateY(0px) translateX(0px) rotate(-4deg);
+    }
+    33% {
+      transform: translateY(-24px) translateX(12px) rotate(6deg);
+    }
+    66% {
+      transform: translateY(-8px) translateX(-8px) rotate(-2deg);
+    }
+  }
+
+  @keyframes butterflyFloat2 {
+    0%, 100% {
+      transform: translateY(0px) translateX(0px) rotate(5deg);
+    }
+    40% {
+      transform: translateY(-30px) translateX(-15px) rotate(-6deg);
+    }
+    80% {
+      transform: translateY(-10px) translateX(8px) rotate(3deg);
+    }
+  }
+
+  @keyframes butterflyFloat3 {
+    0%, 100% {
+      transform: translateY(0px) translateX(0px) rotate(2deg);
+    }
+    50% {
+      transform: translateY(-18px) translateX(16px) rotate(-5deg);
+    }
+  }
+
+  @keyframes butterflyFloat4 {
+    0%, 100% {
+      transform: translateY(0px) translateX(0px) rotate(-3deg);
+    }
+    50% {
+      transform: translateY(-22px) translateX(-14px) rotate(4deg);
+    }
+  }
+
+  /* Butterfly Flapping Keyframes */
+  @keyframes wingFlapLeft {
+    0%, 100% {
+      transform: scaleX(1);
+    }
+    50% {
+      transform: scaleX(0.2);
+    }
+  }
+
+  @keyframes wingFlapRight {
+    0%, 100% {
+      transform: scaleX(1);
+    }
+    50% {
+      transform: scaleX(0.2);
+    }
+  }
+
+  /* Cloud float */
+  @keyframes cloudPulse {
+    0%, 100% {
+      transform: translateY(0px) scale(1);
+    }
+    50% {
+      transform: translateY(-6px) scale(1.02);
+    }
+  }
+
+  .animate-butterfly-float-1 {
+    animation: butterflyFloat1 9s ease-in-out infinite;
+  }
+
+  .animate-butterfly-float-2 {
+    animation: butterflyFloat2 11s ease-in-out infinite;
+  }
+
+  .animate-butterfly-float-3 {
+    animation: butterflyFloat3 8s ease-in-out infinite;
+  }
+
+  .animate-butterfly-float-4 {
+    animation: butterflyFloat4 10s ease-in-out infinite;
+  }
+
+  .animate-wing-flap-left {
+    transform-origin: 25px 23px;
+    animation: wingFlapLeft 0.35s ease-in-out infinite;
+  }
+
+  .animate-wing-flap-right {
+    transform-origin: 25px 23px;
+    animation: wingFlapRight 0.35s ease-in-out infinite;
+  }
+
+  .animate-cloud-pulse {
+    animation: cloudPulse 6s ease-in-out infinite;
+  }
+}
+
+/* Custom scrollbar styling for a cozy, clean look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(203, 213, 225, 0.6);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.8);
+}
